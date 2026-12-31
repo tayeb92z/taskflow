@@ -13,3 +13,4 @@ Plateforme web de gestion de projet de type Kanban, réalisée comme projet fil 
 
 - [Cahier des charges](cahier_des_charges_taskflow.pdf)
 - [Architecture du système d'information](schema_architecture_si.png)
+- [Schéma réseau](schema_reseau.png)
